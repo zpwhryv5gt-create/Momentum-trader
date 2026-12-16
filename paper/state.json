@@ -17,7 +17,7 @@
   "pending": null,
   "benchmark_pending": null,
   "last_target": {},
-  "last_bar": "2026-12-04 16:00:00+00:00",
+  "last_bar": "2026-12-16 16:00:00+00:00",
   "quote_scales": {
     "VWRP.L": {
       "currency": "GBP",
@@ -48,6 +48,6 @@
       "scale": 1.0
     }
   },
-  "checked_at": "2026-12-04 17:05:30.966659+00:00",
-  "gate_passed": false
+  "checked_at": "2026-12-16 18:58:46.554108+00:00",
+  "gate_passed": true
 }
