@@ -1,6 +1,6 @@
 # V8 forward paper test
 
-Observed at 2026-12-18 15:05:33.043623+00:00; latest completed price bar starts 2026-12-18 14:00:00+00:00.
+Observed at 2026-12-18 19:49:23.998373+00:00; latest completed price bar starts 2026-12-18 16:00:00+00:00.
 
 Started 2026-09-09 16:57:19.179505+00:00 with £1,000. Simulated fills only.
 
@@ -9,8 +9,8 @@ Started 2026-09-09 16:57:19.179505+00:00 with £1,000. Simulated fills only.
 | Portfolio | £1005.04 |
 | Today, provisional until session data complete | £0.00 (0.00%) |
 | Since start | £5.04 (0.50%) |
-| VWRP since start | -1.88% |
-| Difference | 2.39 percentage points |
+| VWRP since start | -1.16% |
+| Difference | 1.66 percentage points |
 | Simulated strategy costs | £6.88 |
 
 Holdings (units): {}.
