@@ -1,7 +1,7 @@
 {
   "status": "OK",
-  "checked_at": "2026-12-18 19:49:23.998373+00:00",
-  "last_bar": "2026-12-18 16:00:00+00:00",
-  "gate_passed": true,
+  "checked_at": "2026-12-21 17:58:04.649140+00:00",
+  "last_bar": "2026-12-21 16:00:00+00:00",
+  "gate_passed": false,
   "fills_this_run": 0
 }
