@@ -1,4 +1,7 @@
 {
-  "status": "OUTSIDE_SESSION",
-  "checked_at": "2026-12-22 21:31:51.458186+00:00"
+  "status": "OK",
+  "checked_at": "2026-12-23 15:50:38.525668+00:00",
+  "last_bar": "2026-12-23 14:00:00+00:00",
+  "gate_passed": true,
+  "fills_this_run": 0
 }

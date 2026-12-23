@@ -14,10 +14,18 @@
     },
     "costs": 0.7993605115907275
   },
-  "pending": null,
+  "pending": {
+    "recorded_at": "2026-12-23 15:50:38.525668+00:00",
+    "signal_bar": "2026-12-23 14:00:00+00:00",
+    "target": {
+      "EQQQ.L": 0.4581543616937542
+    }
+  },
   "benchmark_pending": null,
-  "last_target": {},
-  "last_bar": "2026-12-22 14:00:00+00:00",
+  "last_target": {
+    "EQQQ.L": 0.4581543616937542
+  },
+  "last_bar": "2026-12-23 14:00:00+00:00",
   "quote_scales": {
     "VWRP.L": {
       "currency": "GBP",
@@ -48,6 +56,6 @@
       "scale": 1.0
     }
   },
-  "checked_at": "2026-12-22 15:56:34.802425+00:00",
-  "gate_passed": false
+  "checked_at": "2026-12-23 15:50:38.525668+00:00",
+  "gate_passed": true
 }
